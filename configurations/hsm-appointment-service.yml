@@ -1,0 +1,6 @@
+spring:
+  config:
+    import: optional:application-common.yml
+
+server:
+  port: 8086
